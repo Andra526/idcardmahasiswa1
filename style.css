@@ -14,8 +14,8 @@ body {
 
 .student-card {
   display: flex;
-  width: 440px;
-  height: 270px; 
+  width: 460px;
+  height: 290px; 
   background-color: #fff;
   border-radius: 16px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
@@ -39,8 +39,8 @@ body {
 }
 
 .student-photo {
-  width: 85px;
-  height: 100px;
+  width: 95px;
+  height: 110px;
   border-radius: 10px;
   border: 3px solid #fff;
   object-fit: cover;
